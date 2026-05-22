@@ -1,0 +1,10 @@
+instance,n,method,solver,status,W,lower_bound,gap_percent,time_sec,time_limit
+debug,6,MILP (Branch-and-Cut),PuLP / HIGHS,Optimal,356.0,356.0,0.0,0.10,30
+debug,6,CP-SAT,OR-Tools CP-SAT,Optimal,356.0,356.0,0.0,0.07,30
+debug,6,Simulated Annealing,SA (BL-Fill, swap/rotate/shift),Heuristic,356.0,,0.0,10.00,10
+medium,12,MILP (Branch-and-Cut),PuLP / HIGHS,Optimal,501.999999,501.999999,0.0,90.04,90
+medium,12,CP-SAT,OR-Tools CP-SAT,Feasible,502.0,492.0,1.9920318725099602,90.02,90
+medium,12,Simulated Annealing,SA (BL-Fill, swap/rotate/shift),Heuristic,508.0,,1.1952193250900778,30.00,30
+full,33,MILP (Branch-and-Cut),PuLP / HIGHS,Not Solved,,1091.798516210752,,180.15,180
+full,33,CP-SAT,OR-Tools CP-SAT,Feasible,1140.0,1092.0,4.2105263157894735,180.02,180
+full,33,Simulated Annealing,SA (BL-Fill, swap/rotate/shift),Heuristic,1166.0,,6.7765567765567765,60.00,60
